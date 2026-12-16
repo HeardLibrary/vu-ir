@@ -68,7 +68,7 @@ ssr:
 # 'synced' with the 'dspace.server.url' setting in your backend's local.cfg.
 rest:
   ssl: true
-  host: dev-irbe.library.vanderbilt.edu
+  host: irbe.library.vanderbilt.edu
   port: 443
   # NOTE: Space is capitalized because 'namespace' is a reserved string in TypeScript
   nameSpace: /server
@@ -400,7 +400,7 @@ info:
 # Whether to enable Markdown (https://commonmark.org/) and MathJax (https://www.mathjax.org/)
 # display in supported metadata fields. By default, only dc.description.abstract is supported.
 markdown:
-  enabled: false
+  enabled: true
   mathjax: false
 
 # Which vocabularies should be used for which search filters

@@ -337,7 +337,7 @@
     }
   },
   "collection": {
-    "defaultBrowseTab": "search",
+    "defaultBrowseTab": "browse_dateissued",
     "searchSection": {
       "showSidebar": true
     },

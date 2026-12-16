@@ -11,6 +11,10 @@
                 <ds-comcol-page-header
                   [name]="dsoNameService.getName(collection)">
                 </ds-comcol-page-header>
+<a class="btn btn-outline-primary btn-sm mb-3"
+   [href]="'/access-request/request?collection=' + collection.id">
+  <i class="fas fa-user-plus" aria-hidden="true"></i> Request submit access
+</a>
                 <!-- Collection logo -->
                 @if (logoRD$) {
                   <ds-comcol-page-logo

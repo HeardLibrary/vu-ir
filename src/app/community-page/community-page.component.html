@@ -7,6 +7,11 @@
             <header class="comcol-header me-auto">
               <!-- Community name -->
               <ds-comcol-page-header [name]="dsoNameService.getName(communityPayload)"></ds-comcol-page-header>
+
+<a class="btn btn-outline-primary btn-sm mb-3"
+   [href]="'/access-request/request?community=' + communityPayload.id">
+  <i class="fas fa-user-plus" aria-hidden="true"></i> Request submit access
+</a>
               <!-- Community logo -->
               @if (logoRD$) {
                 <ds-comcol-page-logo [logo]="(logoRD$ | async)?.payload" [alternateText]="'community.logo' | translate">
